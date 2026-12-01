@@ -1,0 +1,19 @@
+{
+  "id": "/",
+  "name": "晨諾創意 Sincerity Design",
+  "short_name": "晨諾創意",
+  "description": "深耕實體通路視覺設計十多年，專精快閃店設計、門店輕裝修、POSM陳列與門店流程系統蕉來旺。",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#002FA7",
+  "background_color": "#FFFFFF",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
